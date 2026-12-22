@@ -1,0 +1,64 @@
+# LeetCode Solutions – Java
+
+This repository contains my LeetCode problem-solving practice using **Java**. I am solving problems regularly to improve my Data Structures and Algorithms (DSA) skills and strengthen my problem-solving abilities.
+
+## Topics Covered
+
+- Arrays
+- Searching
+- Sorting
+- Two Pointers
+- Sliding Window
+- Hashing
+- Other DSA topics (as I progress)
+
+## Current Progress
+
+**Current Focus:** Arrays
+
+I am solving random Array-based problems on LeetCode instead of following a fixed question order.
+
+| Topic | Status |
+|---|---|
+| Arrays | In Progress |
+| Strings | Upcoming |
+| Searching & Sorting | Upcoming |
+| Linked List | Upcoming |
+| Stack & Queue | Upcoming |
+| Trees & Graphs | Upcoming |
+| Dynamic Programming | Upcoming |
+
+## Language Used
+
+- Java
+
+## Repository Structure
+
+```text
+LeetCode/
+├── Array/
+│   ├── TwoSum.java
+│   ├── BestTimeToBuyAndSellStock.java
+│   └── OtherArrayProblems.java
+├── README.md
+```
+
+*The files and folders will grow as I solve more problems.*
+
+## My Goal
+
+- Practice DSA consistently.
+- Improve logical thinking and coding skills.
+- Understand different approaches to solving problems.
+- Analyze time and space complexity.
+- Prepare for technical interviews and placements.
+
+## LeetCode Profile
+
+[Visit My LeetCode Profile](https://github.com/suraj-cse7/LeetCode)
+
+---
+
+**Consistency is the key to mastering DSA.**
+
+I will keep updating this repository as I solve more problems.
