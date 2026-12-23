@@ -69,6 +69,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/suraj-cse7/LeetCode/tree/master/0724-find-pivot-index) |
 ## Design
 |  |
 | ------- |
@@ -77,4 +78,5 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/suraj-cse7/LeetCode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
