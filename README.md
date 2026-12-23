@@ -62,3 +62,19 @@ LeetCode/
 **Consistency is the key to mastering DSA.**
 
 I will keep updating this repository as I solve more problems.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
+<!---LeetCode Topics End-->
