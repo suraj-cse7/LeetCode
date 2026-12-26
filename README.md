@@ -69,6 +69,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/suraj-cse7/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/suraj-cse7/LeetCode/tree/master/0118-pascals-triangle) |
 | [0303-range-sum-query-immutable](https://github.com/suraj-cse7/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/suraj-cse7/LeetCode/tree/master/0724-find-pivot-index) |
 ## Design
@@ -96,4 +97,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/suraj-cse7/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/suraj-cse7/LeetCode/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
